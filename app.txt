@@ -7,3 +7,4 @@ Login Feature: Enabled
 Login validation: Enabled
 Reset Test 1
 Reset Test 2
+PaymentStatus= InProgress
