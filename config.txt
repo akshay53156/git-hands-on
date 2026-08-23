@@ -1,4 +1,5 @@
 ApplicationPort=8080
 Environment=Development
 Database=MySQL
-DebugMode=True
+LogLevel=INFO
+PaymentTimeout=30
