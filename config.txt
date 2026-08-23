@@ -1,0 +1,3 @@
+ApplicationPort=8080
+Environment=Development
+Database=MySQL
