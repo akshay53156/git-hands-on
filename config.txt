@@ -2,3 +2,4 @@ ApplicationPort=8080
 Environment=Development
 Database=MySQL
 LogLevel=INFO
+PaymentTimeout=30
