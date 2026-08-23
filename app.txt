@@ -3,3 +3,5 @@ Version: 1.0
 Environment: Development
 Status:Running
 Version:1.1
+Login Feature: Enabled
+Login validation: Enabled
